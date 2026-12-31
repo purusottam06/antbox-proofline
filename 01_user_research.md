@@ -5,7 +5,7 @@
 ---
 
 ## Why This Section Is Incomplete
-Due to time constraints before the submission deadline, I was unable to complete 3 live ~15-minute interviews (or collect 15+ survey responses) with verified Customer Support Team Leads / ops leads. Following the principle of **real evidence over polish**, no placeholder or invented quotes have been added.
+Due to time constraints before the submission deadline, I was unable to complete 3 live ~15-minute interviews  with verified Customer Support Team Leads / ops leads. Following the principle of **real evidence over polish**, no placeholder or invented quotes have been added.
 
 ---
 
