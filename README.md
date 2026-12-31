@@ -17,8 +17,8 @@ Proofline tackles the **Week-3 AI Trust Cliff** for SMB Customer Support Team Le
 ---
 
 ## Repository Contents
-- [`01_user_research.md`](./01_user_research.md) — Real user interviews, anonymized quotes, observed pain points, and the **Assumptions Invalidated** table
-- [`02_competitive_teardown.md`](./02_competitive_teardown.md) — Hands-on teardown of 2 real tools across 2 realistic support-lead tasks with friction screenshots in `/assets`
+- [`01_user_research.md`](./01_user_research.md) — Research plan, interview questions & assumptions to validate (live interviews pending; no fabricated data included)
+- [`02_competitive_teardown.md`](./02_competitive_teardown.md) — Hands-on teardown of Claude and Notion AI across 2 realistic support-lead tasks with friction screenshots in `/assets`
 - [`03_prd_and_strategy.md`](./03_prd_and_strategy.md) — Target persona, JTBD, 4-week sprint scope (1 AI Eng + 1 Full-Stack Eng), anti-roadmap, and 4-case AI Failure Matrix
 - [`05_metrics_and_experiment.md`](./05_metrics_and_experiment.md) — North Star metric, activation/retention metrics, AI guardrails, and Shadow Mode → Assisted Review ship-or-kill rule
 - [`/assets`](./assets) — Screenshots from the competitive teardown and key prototype states
